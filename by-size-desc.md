@@ -1,6 +1,30 @@
 # By `size` (desc)
 
-2026-01-15T16:08:29.958Z
+2026-12-12T21:05:05.970Z
+
+## [DefinitelyTyped](https://github.com/TomasHubelbauer/DefinitelyTyped)
+
+⚖️ 816998
+
+🏷 
+
+📒 The repository for high quality TypeScript type definitions.
+
+## [bun](https://github.com/TomasHubelbauer/bun)
+
+⚖️ 276690
+
+🏷 
+
+📒 Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
+
+## [iOS](https://github.com/TomasHubelbauer/iOS)
+
+⚖️ 236541
+
+🏷 
+
+📒 :iphone: Home Assistant for Apple platforms
 
 ## [puppeteer-bazos-cz-scraper](https://github.com/TomasHubelbauer/puppeteer-bazos-cz-scraper)
 
@@ -9,6 +33,14 @@
 🏷 bazos, bazos-cz, node, nodejs, puppeteer, scraper
 
 📒 Bazos.cz scraper built using Puppeteer used for obtaining search results as JSON.
+
+## [html-to-image](https://github.com/TomasHubelbauer/html-to-image)
+
+⚖️ 73328
+
+🏷 
+
+📒 ✂️ Generates an image from a DOM node using HTML5 canvas and SVG.
 
 ## [fatcow-icons](https://github.com/TomasHubelbauer/fatcow-icons)
 
@@ -58,6 +90,14 @@
 
 📒 A JavaScript protobuf wire payload parser
 
+## [knip](https://github.com/TomasHubelbauer/knip)
+
+⚖️ 33492
+
+🏷 
+
+📒 ✂️  Find unused files, dependencies and exports in your JavaScript and TypeScript projects. Knip it before you ship it!
+
 ## [js-qr-scanner-library-comparison](https://github.com/TomasHubelbauer/js-qr-scanner-library-comparison)
 
 ⚖️ 31756
@@ -105,6 +145,14 @@
 🏷 blender, blender-gargantua, gargantua, gargantua-black-hole, interstellar
 
 📒 Blender recreation of the Gargantua black hole from Interstellar
+
+## [velopopuli](https://github.com/TomasHubelbauer/velopopuli)
+
+⚖️ 18503
+
+🏷 
+
+📒 The people's indoor ride: free, open-source indoor cycling, built by riders for riders. Ride a GPX file, or plan a route anywhere in the world, through the real place in 3D, built from open map and elevation data. Smart trainer control, structured workouts and group rides. Windows, macOS and Linux.
 
 ## [mapsforge](https://github.com/TomasHubelbauer/mapsforge)
 
@@ -378,14 +426,6 @@
 
 📒 A script-based local MCP server demonstration. The server is built in Bun and runs in VS Code Copilot Chat in agent mode.
 
-## [tomashubelbauer](https://github.com/TomasHubelbauer/tomashubelbauer)
-
-⚖️ 723
-
-🏷 tomashubelbauer
-
-📒 My GitHub profile page repository
-
 ## [mic-holder](https://github.com/TomasHubelbauer/mic-holder)
 
 ⚖️ 715
@@ -441,6 +481,14 @@
 🏷 es-modules, esm, photopea, uzip, uzipjs, zip
 
 📒 ESM package of the UZIP.js module by Photopea
+
+## [tomashubelbauer](https://github.com/TomasHubelbauer/tomashubelbauer)
+
+⚖️ 526
+
+🏷 tomashubelbauer
+
+📒 My GitHub profile page repository
 
 ## [analog-panel-meter](https://github.com/TomasHubelbauer/analog-panel-meter)
 
@@ -570,6 +618,14 @@
 
 📒 A to-do list
 
+## [hubelbauer.net](https://github.com/TomasHubelbauer/hubelbauer.net)
+
+⚖️ 340
+
+🏷 blog, hubelbauer, personal-website, tomas-hubelbauer
+
+📒 My personal website
+
 ## [raspi-mouse-jiggler](https://github.com/TomasHubelbauer/raspi-mouse-jiggler)
 
 ⚖️ 339
@@ -577,14 +633,6 @@
 🏷 mouse-jiggler, raspberry-pi, raspberry-pi-pico
 
 📒 Raspberry Pi Pico mouse jiggler
-
-## [hubelbauer.net](https://github.com/TomasHubelbauer/hubelbauer.net)
-
-⚖️ 336
-
-🏷 blog, hubelbauer, personal-website, tomas-hubelbauer
-
-📒 My personal website
 
 ## [next-13-ssg](https://github.com/TomasHubelbauer/next-13-ssg)
 
@@ -2226,6 +2274,14 @@
 
 📒 Using Flirc to control an IR LED strip
 
+## [bun-react](https://github.com/TomasHubelbauer/bun-react)
+
+⚖️ 6
+
+🏷 
+
+📒 A sample of using TypeScript and React in a Bun server.
+
 ## [localhost.run-custom-domain-https](https://github.com/TomasHubelbauer/localhost.run-custom-domain-https)
 
 ⚖️ 6
@@ -2353,6 +2409,14 @@
 🏷 contenteditable
 
 📒 Making contenteditable less useless
+
+## [firefox-unsigned](https://github.com/TomasHubelbauer/firefox-unsigned)
+
+⚖️ 5
+
+🏷 
+
+📒 null
 
 ## [git-submodule-track-branch](https://github.com/TomasHubelbauer/git-submodule-track-branch)
 
@@ -2505,6 +2569,14 @@
 🏷 box-shadow, css
 
 📒 A gradual box shadow technique not achieveable using pure CSS
+
+## [kamoo-twingo-elektra](https://github.com/TomasHubelbauer/kamoo-twingo-elektra)
+
+⚖️ 4
+
+🏷 electric-vehicle, ev, kamoo, lfp, mes-dea, renault, twingo, zebra-battery
+
+📒 Kamoo Twingo Elektra research notes
 
 ## [conspiracy-rss](https://github.com/TomasHubelbauer/conspiracy-rss)
 
@@ -3082,14 +3154,6 @@
 
 📒 null
 
-## [bun-react](https://github.com/TomasHubelbauer/bun-react)
-
-⚖️ 2
-
-🏷 
-
-📒 A sample of using TypeScript and React in a Bun server.
-
 ## [jsx-service-worker](https://github.com/TomasHubelbauer/jsx-service-worker)
 
 ⚖️ 2
@@ -3377,6 +3441,14 @@
 🏷 blender, vscode
 
 📒 Notes for using Blender with VS Code
+
+## [bun-dep](https://github.com/TomasHubelbauer/bun-dep)
+
+⚖️ 1
+
+🏷 
+
+📒 null
 
 ## [vscode-local-extensions](https://github.com/TomasHubelbauer/vscode-local-extensions)
 
@@ -3801,6 +3873,14 @@
 🏷 he3
 
 📒 A webcam page for with with He3 as a face camera
+
+## [bun-dep-user](https://github.com/TomasHubelbauer/bun-dep-user)
+
+⚖️ 0
+
+🏷 
+
+📒 null
 
 ## [mcp-a2a](https://github.com/TomasHubelbauer/mcp-a2a)
 
